@@ -8,7 +8,10 @@ Here's a list of the most common features that can be mapped:
 * Scene => Room
 * 'MESH' object => Model object
 * Camera => camera
-* 
+* Render Layer => layer
+* Speaker => audio emitter
+* Rigid Body => Box2D fixture (or list of fixtures), only for top-down stuff
+* 2D Curve => path
 
 # Blender Workflow
 This section will describe an efficient workflow in Blender that allows you to easily export to GM:Studio.
