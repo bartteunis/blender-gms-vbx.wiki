@@ -33,3 +33,4 @@ These are very early ideas for something that 'might turn into' a somewhat decen
 > `get_model(model_name)`
 > `get_morph(model_name)`
 > `get_groups(model_name)`
+> `get_texture_slots(model_name)`
