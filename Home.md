@@ -17,6 +17,9 @@ Here's a list of the most common features that can be mapped:
 This section will describe an efficient workflow in Blender that allows you to easily export to GM:Studio.
 A link to a template will be added here later on.
 
+The basics are the following: 
+> The top-down Blender view should correspond to the top-down view of GM:Studio's Room Editor
+
 # "API"
 These are very early ideas for something that 'might turn into' a somewhat decent API someday.
 ## Cameras
