@@ -20,6 +20,9 @@ A link to a template will be added here later on.
 The basics are the following: 
 > The top-down Blender view should correspond to the top-down view of GM:Studio's Room Editor
 
+Translucent models are rendered on a different render layer in Blender so it can be imported on another layer in GM that can be drawn on top of the rest.
+The mapping of Blender object to GM:S instance is 1-on-1. This makes things a lot easier.
+
 # "API"
 These are very early ideas for something that 'might turn into' a somewhat decent API someday.
 ## Cameras
@@ -29,3 +32,4 @@ These are very early ideas for something that 'might turn into' a somewhat decen
 ## Models
 > `get_model(model_name)`
 > `get_morph(model_name)`
+> `get_groups(model_name)`
