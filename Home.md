@@ -15,3 +15,14 @@ Here's a list of the most common features that can be mapped:
 
 # Blender Workflow
 This section will describe an efficient workflow in Blender that allows you to easily export to GM:Studio.
+A link to a template will be added here later on.
+
+# "API"
+These are very early ideas for something that 'might turn into' a somewhat decent API someday.
+## Cameras
+`get_camera()`
+## Scenes
+`get_scene()`
+## Models
+> `get_model(model_name)`
+> `get_morph(model_name)`
