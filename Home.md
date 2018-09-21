@@ -10,7 +10,7 @@ Here's a list of the most common features that can be mapped:
 * Camera => camera
 * Render Layer => layer
 * Speaker => audio emitter
-* Rigid Body => Box2D fixture (or list of fixtures), only for top-down stuff
+* Rigid Body => Box2D 'body' as a fixture (or list of fixtures), only for top-down stuff
 * 2D Curve => path
 
 # Blender Workflow
