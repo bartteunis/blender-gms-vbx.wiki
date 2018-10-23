@@ -25,15 +25,32 @@ The mapping of Blender object to GM:S instance is 1-on-1. This makes things a lo
 
 # "API"
 These are very early ideas for something that 'might turn into' a somewhat decent API someday.
+## Physics
+> `blmod_get_body(object,[vertex_group_name])`
+
+Returns a physics 'body' for the given object. This is a ds_list containing a single fixture or multiple chain fixtures when the object's rigid body shape is set to 'Mesh'. The vertex_group_name parameter is optional and is only used with 'Mesh' body shapes.
+> `blmod_bind_body(body)`
+
+Binds the fixtures of the given body to the calling instance.
 ## Cameras
-`get_camera()`
+`blmod_get_camera()`
 ## Scenes
-`get_scene()`
+`blmod_get_scene()`
+
+`blmod_scene_apply_room()`
+
+Applies the scene from the model to the current room. Both models with solid and transparant faces will be drawn on the appropriate layers. The active scene camera is assigned to view[0].
+
+## Speakers
+`blmod_get_speaker()`
+
+Get a speaker from the given Blender model.
+
 ## Models
-> `get_model(model_name)`
+> `blmod_get_model(model_name)`
 
-> `get_morph(model_name)`
+> `blmod_get_morph(model_name)`
 
-> `get_groups(model_name)`
+> `blmod_get_groups(model_name)`
 
-> `get_texture_slots(model_name)`
+> `blmod_get_texture_slots(model_name)`
