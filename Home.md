@@ -33,7 +33,7 @@ Returns a physics 'body' for the given object. This is a ds_list containing a si
 
 Binds the fixtures of the given body to the calling instance.
 ## Cameras
-`blmod_get_camera()`
+> `blmod_get_camera()`
 ## Scenes
 > `blmod_get_scene()`
 
