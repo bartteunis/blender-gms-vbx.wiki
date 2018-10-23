@@ -8,7 +8,7 @@ Here's a list of the most common features that can be mapped:
 * Scene => Room
 * 'MESH' object => Model object
 * Camera => camera
-* Render Layer => layer
+* Render Layer => layer (both translucent and solid materials)
 * Speaker => audio emitter
 * Rigid Body => Box2D 'body' as a fixture (or list of fixtures), only for top-down stuff
 * 2D Curve => path
@@ -35,16 +35,19 @@ Binds the fixtures of the given body to the calling instance.
 ## Cameras
 `blmod_get_camera()`
 ## Scenes
-`blmod_get_scene()`
+> `blmod_get_scene()`
 
-`blmod_scene_apply_room()`
+> `blmod_scene_apply_room()`
 
 Applies the scene from the model to the current room. Both models with solid and transparant faces will be drawn on the appropriate layers. The active scene camera is assigned to view[0].
 
 ## Speakers
-`blmod_get_speaker()`
+> `blmod_get_speaker()`
 
 Get a speaker from the given Blender model.
+
+## Emptys
+> `blmod_get_empty()`
 
 ## Models
 > `blmod_get_model(model_name)`
@@ -54,3 +57,5 @@ Get a speaker from the given Blender model.
 > `blmod_get_groups(model_name)`
 
 > `blmod_get_texture_slots(model_name)`
+
+> `blmod_get_transform_matrix(object_name)`
