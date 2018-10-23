@@ -49,6 +49,9 @@ Get a speaker from the given Blender model.
 ## Emptys
 > `blmod_get_empty()`
 
+## Armatures
+> `blmod_get_armature()`
+
 ## Models
 > `blmod_get_model(model_name)`
 
