@@ -25,6 +25,12 @@ The mapping of Blender object to GM:S instance is 1-on-1. This makes things a lo
 
 # "API"
 These are very early ideas for something that 'might turn into' a somewhat decent API someday.
+
+## General
+> blmod_model_open(filename)
+
+> blmod_model_close(model_index)
+
 ## Physics
 > `blmod_get_body(object,[vertex_group_name])`
 
@@ -32,6 +38,11 @@ Returns a physics 'body' for the given object. This is a ds_list containing a si
 > `blmod_bind_body(body)`
 
 Binds the fixtures of the given body to the calling instance.
+
+> blmod_delete_body(body)
+
+Deletes the given body, freeing the memory it uses.
+
 ## Cameras
 > `blmod_get_camera()`
 ## Scenes
