@@ -28,12 +28,15 @@ These are very early ideas for something that 'might turn into' a somewhat decen
 
 ## General
 > `blmod_model_open(filename)`
+
 Opens a Blender model from the given filename and returns an index to be used in all further calls to the functions of this API.
 
 > `blmod_model_close(model_index)`
+
 Closes the given Blender model, freeing the data structures that are being used.
 
 > `blmod_get(type,name)`
+
 Get an object of a given type with the given name 
 Type is one of the following enum values: 
 * blmod_blender_type.object
