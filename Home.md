@@ -90,3 +90,6 @@ Get a speaker from the given Blender model.
 
 ## Groups
 > `blmod_group_as_model(group_name)`
+
+Get a group defined in the Blender model and create a vertex buffer for it.
+Returns the created vertex buffer.
