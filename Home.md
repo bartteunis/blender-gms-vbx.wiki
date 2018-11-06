@@ -13,11 +13,11 @@ Here's a list of the most common features that can be mapped:
 * Rigid Body => Box2D 'body' as a fixture (or list of fixtures), only for top-down stuff
 * 2D Curve => path
 
-# Blender Workflow
+# Blender to GameMaker:Studio Workflow
 This section will describe an efficient workflow in Blender that allows you to easily export to GM:Studio.
 A link to a template will be added here later on.
 
-The basics are the following: 
+The basic idea is the following: 
 > The top-down Blender view should correspond to the top-down view of GM:Studio's Room Editor
 
 Translucent models are rendered on a different render layer in Blender so it can be imported on another layer in GM that can be drawn on top of the rest.
