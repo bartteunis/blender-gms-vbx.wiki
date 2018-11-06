@@ -27,9 +27,20 @@ The mapping of Blender object to GM:S instance is 1-on-1. This makes things a lo
 These are very early ideas for something that 'might turn into' a somewhat decent API someday.
 
 ## General
-> blmod_model_open(filename)
+> `blmod_model_open(filename)`
+Opens a Blender model from the given filename and returns an index to be used in all further calls to the functions of this API.
 
-> blmod_model_close(model_index)
+> `blmod_model_close(model_index)`
+Closes the given Blender model, freeing the data structures that are being used.
+
+> `blmod_get(type,name)`
+Get an object of a given type with the given name 
+Type is one of the following enum values: 
+* blmod_blender_type.object
+* blmod_blender_type.camera
+* blmod_blender_type.empty
+* blmod_blender_type.speaker
+* blmod_blender_type.armature
 
 ## Physics
 > `blmod_get_body(object,[vertex_group_name])`
@@ -73,3 +84,6 @@ Get a speaker from the given Blender model.
 > `blmod_get_texture_slots(model_name)`
 
 > `blmod_get_transform_matrix(object_name)`
+
+## Groups
+> `blmod_group_as_model(group_name)`
