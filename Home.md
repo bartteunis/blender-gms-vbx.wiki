@@ -45,6 +45,11 @@ Type is one of the following enum values:
 * blmod_blender_type.speaker
 * blmod_blender_type.armature
 
+## JSON node navigation
+> `blmod_node_selected_objects(model_index)`
+
+Returns a reference to the `bpy.context.selected_objects` node in the JSON data (ds_map).
+
 ## Physics
 > `blmod_get_body(object,[vertex_group_name])`
 
