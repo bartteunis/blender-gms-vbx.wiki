@@ -29,7 +29,7 @@ These are very early ideas for something that 'might turn into' a somewhat decen
 ## General
 > `blmod_model_open(filename)`
 
-Opens a Blender model from the given filename and returns an index to be used in all further calls to the functions of this API. (Returns the handle to the root map returned by `json_decode`)
+Opens a Blender model from the given filename and returns an index to be used in all further calls to the functions of this API. (i.e. the handle to the root map returned by `json_decode`)
 
 > `blmod_model_close(model_index)`
 
@@ -49,6 +49,8 @@ Type is one of the following enum values:
 > `blmod_node_selected_objects(model_index)`
 
 Returns a reference to the `bpy.context.selected_objects` node (a ds_map) in the JSON data of the given model_index.
+
+> `blmod_node_scene(model_index`
 
 ## Physics
 > `blmod_get_body(object,[vertex_group_name])`
