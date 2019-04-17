@@ -29,7 +29,7 @@ These are very early ideas for something that 'might turn into' a somewhat decen
 ## General
 > `blmod_model_open(filename)`
 
-Opens a Blender model from the given filename and returns an index to be used in all further calls to the functions of this API.
+Opens a Blender model from the given filename and returns an index to be used in all further calls to the functions of this API. (Returns the handle to the root map returned by `json_decode`)
 
 > `blmod_model_close(model_index)`
 
