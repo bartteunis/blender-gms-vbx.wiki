@@ -55,7 +55,9 @@ Maps the given render layer in the Blender file to the given room layer.
 
 Returns a reference to the `bpy.context.selected_objects` node (a ds_map) in the JSON data of the given model_index.
 
-> `blmod_node_scene(model_index`
+> `blmod_node_scene(model_index)`
+
+Returns a reference to the `bpy.context.scene`node (a ds_map) in the JSON data of the given model_index.
 
 ## Physics
 > `blmod_get_body(object,[vertex_group_name])`
