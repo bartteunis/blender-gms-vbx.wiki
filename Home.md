@@ -45,6 +45,11 @@ Type is one of the following enum values:
 * blmod_blender_type.speaker
 * blmod_blender_type.armature
 
+## Drawing
+> `blmod_layer_map("RenderLayer","GMSLayer")`
+
+Maps the given render layer in the Blender file to the given room layer.
+
 ## Node navigation
 > `blmod_node_selected_objects(model_index)`
 
@@ -66,6 +71,9 @@ Deletes the given body, freeing the memory it uses.
 
 ## Cameras
 > `blmod_get_camera()`
+
+Get a camera from the given Blender model file. Returns a new GMS camera.
+
 ## Scenes
 > `blmod_get_scene()`
 
@@ -76,7 +84,7 @@ Applies the scene from the model to the current room. Both models with solid and
 ## Speakers
 > `blmod_get_speaker()`
 
-Get a speaker from the given Blender model.
+Get a speaker from the given Blender model. Returns an audio emitter.
 
 ## Emptys
 > `blmod_get_empty()`
@@ -100,3 +108,7 @@ Get a speaker from the given Blender model.
 
 Get a group defined in the Blender model and create a vertex buffer for it.
 Returns the created vertex buffer.
+
+> `blmod_group_objects(group_name)`
+
+Get a list with the objects in the given group.
