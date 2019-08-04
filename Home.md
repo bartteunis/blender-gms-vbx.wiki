@@ -69,7 +69,7 @@ Binds the fixtures of the given body to the calling instance.
 
 > `blmod_delete_body(body)`
 
-Deletes the given body, freeing the memory it uses.
+Deletes the given body, freeing the memory it uses (fixtures and ds_list)
 
 ## Cameras
 > `blmod_get_camera()`
