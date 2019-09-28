@@ -1,1 +1,3 @@
+### Mapping considerations
+
 ## Cameras
