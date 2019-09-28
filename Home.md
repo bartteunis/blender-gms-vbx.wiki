@@ -2,6 +2,8 @@ Welcome to the Blender to GM:Studio Exporter Wiki!
 
 This wiki will try to give an overview on how to export from Blender to GM:Studio using the plugin.
 
+For considerations on mapping specific object types, see [[Mapping considerations]].
+
 # Feature mapping
 Many Blender features can likely be mapped quite cleanly to GM:Studio features.
 Here's a list of the most common features that can be mapped: 
